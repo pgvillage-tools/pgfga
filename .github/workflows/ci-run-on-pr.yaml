@@ -69,13 +69,20 @@ jobs:
           docker compose version
       - name: ldap and postgres
         run: |
-          docker compose up -d ldap postgres
+          docker compose up -d --wait ldap postgres
       - name: pgfga
         run: |
           docker compose up pgfga --exit-code-from pgfga
       - name: pgtester
         run: |
-          docker compose up pgtester pgtester --exit-code-from pgtester
+          docker compose up pgtester --exit-code-from pgtester
+      # Only runs when a step above failed: shows why ldap/postgres didn't become healthy
+      - name: Show container status and logs on failure
+        if: failure()
+        run: |
+          docker compose ps -a
+          docker compose exec -T ldap ls /container/run/state/ || true
+          docker compose logs ldap postgres
 
   unittests:
     name: Run unittests
@@ -93,7 +100,7 @@ jobs:
           docker compose version
       - name: ldap and postgres
         run: |
-          docker compose up -d ldap postgres
+          docker compose up -d --wait ldap postgres
       - name: Integration tests
         run: |
           make test-coverage
