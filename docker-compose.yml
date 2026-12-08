@@ -22,6 +22,10 @@ services:
       LDAP_ADMIN_PASSWORD: pGfGa
     volumes:
       - ./testdata/ldif:/container/service/slapd/assets/config/bootstrap/ldif/custom
+    ulimits:
+      nofile:
+        soft: 1024
+        hard: 1024
     healthcheck:
       test: ["CMD-SHELL", "test -f /container/run/state/slapd-first-start-done && ldapsearch -x -H ldap://localhost -D cn=admin,dc=pgfga,dc=org -w pGfGa -b dc=pgfga,dc=org -s base >/dev/null || exit 1"]
       interval: 2s
