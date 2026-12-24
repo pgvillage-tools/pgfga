@@ -129,8 +129,8 @@ github.com/mfridman/tparse v0.20.0 h1:HSvbNh4OTDOlz90Zn+JVaftb+f2/Mcg9XT1FoK28C2
 github.com/mfridman/tparse v0.20.0/go.mod h1:OTYAs2BlIOtfsOHf8V3F7R/jRZwj2GgkezGBJXc7up0=
 github.com/onsi/ginkgo/v2 v2.39.1 h1:5prmLnifnB7rXz1RUSTypyImPuc203pM0Kg0PDZpCuc=
 github.com/onsi/ginkgo/v2 v2.39.1/go.mod h1:g2QOFkfSCmiM4V6Vid5+ncrIvGhyeiyFwAM7bCwzAJg=
-github.com/onsi/gomega v1.45.0 h1:xpeWdsohlUzRxFUutPre5uxBMq/Nf/P4WjkD652KCsc=
-github.com/onsi/gomega v1.45.0/go.mod h1:vBqSWf+GIMFRzr/kB1YAXm/6xEIPEBSUaxo2FuZUFRo=
+github.com/onsi/gomega v1.47.1 h1:hvTCTCs/JZqbYhrlTrl+91hRXaHVSAO+seLwUCcsJL0=
+github.com/onsi/gomega v1.47.1/go.mod h1:1AlNjg7LlWHAPZ1sb4dQZajlE80od5Z2gJzxToZVsxk=
 github.com/pkg/errors v0.8.1 h1:iURUrRGxPUNPdy5/HRSm+Yj6okJ6UtLINN0Q9M4+h3I=
 github.com/pkg/errors v0.8.1/go.mod h1:bwawxfHBFNV+L2hUp1rHADufV3IMtnDRdf1r5NINEl0=
 github.com/pmezard/go-difflib v1.0.0/go.mod h1:iKH77koFhYxTK1pcRnkKkqfTogsbg7gZNVY4sRDYZ/4=
